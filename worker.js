@@ -42,6 +42,6 @@ if (!isConfigured) {
     }
 
     // This redirects after sign-in, but a static /game folder is not truly private.
-    window.location.href = new URL("./game/index.html", window.location.href).href;
+    window.location.href = new URL("./game/home.html", window.location.href).href;
   });
 }
