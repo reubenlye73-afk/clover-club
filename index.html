@@ -3,58 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Penguin Club — Snowy Plaza</title>
+  <meta name="theme-color" content="#f4ffe9">
+  <meta name="description" content="Visit Clover Club, a cozy little place to explore and hang out.">
+  <title>Clover Club — Come hang out!</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <main class="game">
-    <header class="topbar">
-      <div class="logo">PENGUIN CLUB</div>
-      <nav class="nav" aria-label="Game menu">
-        <button type="button" data-message="Welcome to the plaza!">MAP</button>
-        <button type="button" data-message="Pick a cool new style!">STYLE</button>
-      </nav>
-    </header>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Clover Club home">🍀 Clover Club</a>
 
-    <section class="scene" aria-label="A snowy penguin plaza">
-      <div class="sun"></div>
-      <div class="cloud cloud-one"></div>
-      <div class="cloud cloud-two"></div>
-      <div class="snow-hill hill-left"></div>
-      <div class="snow-hill hill-right"></div>
+    <button class="menu-toggle" type="button"
+            aria-expanded="false" aria-controls="site-nav">
+      Menu
+    </button>
 
-      <div class="sign">SNOWY PLAZA</div>
-      <div class="igloo"><div class="igloo-door"></div></div>
-      <div class="pine"></div>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#play">Play</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
 
-      <div class="penguin penguin-one">
-        <div class="name">WADDLES</div>
-        <div class="eye"></div>
-      </div>
-
-      <div class="penguin penguin-two">
-        <div class="name">YOU</div>
-        <div class="eye"></div>
-        <div class="scarf"></div>
-      </div>
-
-      <div class="penguin penguin-three">
-        <div class="name">SNOWY</div>
-        <div class="eye"></div>
-      </div>
-
-      <div class="speech" id="speech">Hi! Welcome to the plaza!</div>
-      <button class="play-button" type="button" data-message="Let’s explore the island!">
-        LET’S PLAY
-      </button>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-clover" aria-hidden="true">☘️</div>
+      <h1>Welcome to Clover Club</h1>
+      <p>A cozy little place to explore and hang out.</p>
+      <a class="button" href="#play">Come play</a>
     </section>
 
-    <form class="chat" id="chat-form">
-      <input id="message" type="text" maxlength="50"
-             placeholder="Type a message..." aria-label="Type a message">
-      <button class="send-button" type="submit">SEND</button>
-    </form>
+    <section class="play-section" id="play">
+      <h2>Play Clover Club</h2>
+      <p>Jump into the game and see you around!</p>
+      <div class="game-frame">
+        <iframe
+          src="game/index.html"
+          title="Clover Club game"
+          allow="fullscreen"
+          loading="lazy">
+        </iframe>
+      </div>
+      <p class="game-note">
+        If the game doesn’t appear yet, add your GDevelop web export to the
+        <code>game</code> folder.
+      </p>
+    </section>
+
+    <section class="about-section" id="about">
+      <h2>About the game</h2>
+      <p>
+        Meet the clovers, explore the space, and make yourself at home.
+        Clover Club is a colorful social hangout game.
+      </p>
+    </section>
   </main>
+
+  <footer>
+    <p>Made with 🍀 for Clover Club · <span id="year"></span></p>
+  </footer>
 </body>
 </html>
