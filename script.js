@@ -1,19 +1,12 @@
-const menuButton = document.querySelector(".menu-toggle");
-const navigation = document.querySelector(".site-nav");
-const yearLabel = document.querySelector("#year");
+const form = document.querySelector("#access-form");
+const statusMessage = document.querySelector("#status");
 
-yearLabel.textContent = new Date().getFullYear();
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
 
-menuButton.addEventListener("click", () => {
-  const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-
-  menuButton.setAttribute("aria-expanded", String(!isOpen));
-  navigation.classList.toggle("is-open", !isOpen);
-});
-
-navigation.addEventListener("click", (event) => {
-  if (event.target.closest("a")) {
-    menuButton.setAttribute("aria-expanded", "false");
-    navigation.classList.remove("is-open");
-  }
+  // This is only a visual placeholder.
+  // Connect this form to secure host/server password protection
+  // before using it to restrict access.
+  statusMessage.textContent =
+    "Password protection needs to be connected to your website host.";
 });
