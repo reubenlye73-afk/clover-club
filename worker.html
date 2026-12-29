@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Worker sign-in — Clover Club</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="worker.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <div class="clover" aria-hidden="true">☘</div>
+    <p class="eyebrow">Clover Club</p>
+    <h1>Worker sign-in</h1>
+    <p class="message">Sign in with your worker account to open the game.</p>
+
+    <form class="form" id="sign-in-form">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="username" required>
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+      <button id="sign-in-button" type="submit">Sign in</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </form>
+
+    <a class="back-link" href="index.html">Back to maintenance page</a>
+  </main>
+</body>
+</html>
