@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Penguin Club — Snowy Plaza</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="topbar">
+      <div class="logo">PENGUIN CLUB</div>
+      <nav class="nav" aria-label="Game menu">
+        <button type="button" data-message="Welcome to the plaza!">MAP</button>
+        <button type="button" data-message="Pick a cool new style!">STYLE</button>
+      </nav>
+    </header>
+
+    <section class="scene" aria-label="A snowy penguin plaza">
+      <div class="sun"></div>
+      <div class="cloud cloud-one"></div>
+      <div class="cloud cloud-two"></div>
+      <div class="snow-hill hill-left"></div>
+      <div class="snow-hill hill-right"></div>
+
+      <div class="sign">SNOWY PLAZA</div>
+      <div class="igloo"><div class="igloo-door"></div></div>
+      <div class="pine"></div>
+
+      <div class="penguin penguin-one">
+        <div class="name">WADDLES</div>
+        <div class="eye"></div>
+      </div>
+
+      <div class="penguin penguin-two">
+        <div class="name">YOU</div>
+        <div class="eye"></div>
+        <div class="scarf"></div>
+      </div>
+
+      <div class="penguin penguin-three">
+        <div class="name">SNOWY</div>
+        <div class="eye"></div>
+      </div>
+
+      <div class="speech" id="speech">Hi! Welcome to the plaza!</div>
+      <button class="play-button" type="button" data-message="Let’s explore the island!">
+        LET’S PLAY
+      </button>
+    </section>
+
+    <form class="chat" id="chat-form">
+      <input id="message" type="text" maxlength="50"
+             placeholder="Type a message..." aria-label="Type a message">
+      <button class="send-button" type="submit">SEND</button>
+    </form>
+  </main>
+</body>
+</html>
