@@ -3,63 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4ffe9">
-  <meta name="description" content="Visit Clover Club, a cozy little place to explore and hang out.">
-  <title>Clover Club — Come hang out!</title>
+  <title>Clover Club — Maintenance</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Clover Club home">🍀 Clover Club</a>
+  <main class="card">
+    <div class="clover" aria-hidden="true">🍀</div>
+    <p class="eyebrow">CLOVER CLUB</p>
+    <h1>We’re getting things ready.</h1>
+    <p class="message">
+      Clover Club is under maintenance right now. Check back soon!
+    </p>
 
-    <button class="menu-toggle" type="button"
-            aria-expanded="false" aria-controls="site-nav">
-      Menu
-    </button>
-
-    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-      <a href="#play">Play</a>
-      <a href="#about">About</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-clover" aria-hidden="true">☘️</div>
-      <h1>Welcome to Clover Club</h1>
-      <p>A cozy little place to explore and hang out.</p>
-      <a class="button" href="#play">Come play</a>
-    </section>
-
-    <section class="play-section" id="play">
-      <h2>Play Clover Club</h2>
-      <p>Jump into the game and see you around!</p>
-      <div class="game-frame">
-        <iframe
-          src="game/index.html"
-          title="Clover Club game"
-          allow="fullscreen"
-          loading="lazy">
-        </iframe>
+    <form id="access-form">
+      <label for="password">Worker password</label>
+      <div class="input-row">
+        <input
+          id="password"
+          name="password"
+          type="password"
+          placeholder="Enter password"
+          autocomplete="current-password"
+          required>
+        <button type="submit">Enter</button>
       </div>
-      <p class="game-note">
-        If the game doesn’t appear yet, add your GDevelop web export to the
-        <code>game</code> folder.
-      </p>
-    </section>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
 
-    <section class="about-section" id="about">
-      <h2>About the game</h2>
-      <p>
-        Meet the clovers, explore the space, and make yourself at home.
-        Clover Club is a colorful social hangout game.
-      </p>
-    </section>
+    <p class="footer-note">Thanks for your patience 🌱</p>
   </main>
-
-  <footer>
-    <p>Made with 🍀 for Clover Club · <span id="year"></span></p>
-  </footer>
 </body>
 </html>
