@@ -1,7 +1,7 @@
 // Replace these with your Supabase project's URL and publishable key.
 // Never put a service-role or secret key in browser code.
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_PUBLISHABLE_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
+const SUPABASE_URL = "https://yhiqknfwurzahfkrxbbe.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_TAp6zUqEkv12YpQiVTI9Ew_zwS7cpKP";
 
 const form = document.getElementById("sign-in-form");
 const statusMessage = document.getElementById("status");
