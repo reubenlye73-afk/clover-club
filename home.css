@@ -288,6 +288,8 @@ a {
 }
 
 .game-card {
+  width: 100%;
+  max-width: 230px;
   min-width: 0;
   overflow: hidden;
   background: var(--panel);
@@ -310,22 +312,6 @@ a {
 
 .art-one {
   background: linear-gradient(135deg, #b48947, #683d8f 70%);
-}
-
-.art-two {
-  background: linear-gradient(135deg, #4c73cf, #552d99 70%);
-}
-
-.art-three {
-  background: linear-gradient(135deg, #ed668d, #752a84 70%);
-}
-
-.art-four {
-  background: linear-gradient(135deg, #5a9b72, #245b68 70%);
-}
-
-.art-five {
-  background: linear-gradient(135deg, #d28b55, #633b9c 70%);
 }
 
 .game-info {
