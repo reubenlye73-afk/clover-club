@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Clover Club</title>
-  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="home.style">
 </head>
 <body>
   <header class="topbar">
@@ -20,7 +20,7 @@
       <a class="nav-link" href="#" aria-label="Profile">♟</a>
       <a class="nav-link" href="#" aria-label="Friends">♧</a>
       <a class="nav-link" href="#" aria-label="Messages">✉</a>
-      <a class="nav-link" href="#" aria-label="Games">▣</a>
+      <a class="nav-link" href="#my-game" aria-label="Games">▣</a>
       <a class="nav-link" href="#" aria-label="Groups">♜</a>
       <a class="nav-link" href="#" aria-label="Settings">⚙</a>
     </nav>
@@ -32,7 +32,7 @@
             <p class="eyebrow">WELCOME TO CLOVER CLUB</p>
             <h1>Find your next favorite game.</h1>
             <p>Explore, play, and hang out with the community.</p>
-            <a class="button" href="#popular">Explore games</a>
+            <a class="button" href="#my-game">Play my game</a>
           </div>
           <div class="banner-decoration" aria-hidden="true">🍀</div>
         </article>
@@ -41,7 +41,7 @@
           <div>
             <p class="eyebrow">COMMUNITY SPOTLIGHT</p>
             <h2>Made by players.<br>Played together.</h2>
-            <a class="text-link" href="#popular">Check it out →</a>
+            <a class="text-link" href="#my-game">Check it out →</a>
           </div>
           <span class="spotlight-icon" aria-hidden="true">✦</span>
         </article>
@@ -51,7 +51,7 @@
         <div class="avatar" aria-hidden="true">🍀</div>
         <div>
           <h2>Hello, cloverplayer!</h2>
-          <p>What are you in the mood to play?</p>
+          <p>Welcome to Clover Club.</p>
         </div>
       </section>
 
@@ -66,25 +66,18 @@
         </div>
       </section>
 
-      <section class="games-section" id="popular">
+      <section class="game-section" id="my-game">
         <div class="section-title">
-          <h2>Test game</h2>
+          <h2>My Game</h2>
         </div>
 
-        <div class="game-grid">
-          <a
-            class="game-card"
-            href="YOUR_GAME_LINK_HERE"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="game-art art-one">🎮</div>
-            <div class="game-info">
-              <h3>My Game</h3>
-              <p>Click to play</p>
-            </div>
-          </a>
-        </div>
+        <iframe
+          class="game-frame"
+          src="YOUR_HOSTED_GAME_URL"
+          title="My GDevelop game"
+          allow="fullscreen; autoplay"
+          allowfullscreen>
+        </iframe>
       </section>
     </main>
   </div>
